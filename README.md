@@ -7,4 +7,4 @@ i usually block whenever i have personal reason to. thanks for being considerate
 
 check my [straw.page](https://sacresscersade.straw.page/) tho 
 
-<img width="1080" height="1350" alt="loool" src="https://github.com/user-attachments/assets/86531137-2255-495d-a063-f46f2e139ae3" />
+<img width="550" height="500" alt="loool" src="https://github.com/user-attachments/assets/86531137-2255-495d-a063-f46f2e139ae3" />
