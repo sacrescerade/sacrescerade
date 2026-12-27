@@ -1,5 +1,5 @@
 ## DNI
-∙ minors under 18.<br/>
+∙ minors under 18 / подростки младше 18.<br/>
 ∙ instant block for <ins>transphobes</ins>/proshippers (esp genshin/hsr/jjk/homestuck ones)/xenophobes/racists/<ins>military edgelords/war fetishists</ins>.<br/>
 ∙ flirty/aggressive people or/and toxic trolls. 
 
