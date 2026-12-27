@@ -7,4 +7,3 @@ i usually block whenever i have personal reason to. thanks for being considerate
 
 check my [straw.page](https://sacresscersade.straw.page/) tho 
 
- подростки младше 18 — не дружу/не общаюсь на постоянной основе. ксенофобные/фэтфобные/трансфобные шутки от ру комьюнити, люди юзающие слова к*ч и другие признаки морального распада — банятся мной безвременно. 
