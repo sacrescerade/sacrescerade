@@ -4,5 +4,6 @@
 ∙ flirty/aggressive people or/and toxic trolls. 
 
 i usually block whenever i have personal reason to. thanks for being considerate.<br/>
+ксенофобные/фэтфобные шутки от ру комьюнити, люди юзающие слова к*ч и прочие признаки морального распада банятся мной безвременно. 
 
 check my [straw.page](https://sacresscersade.straw.page/) tho 
