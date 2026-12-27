@@ -1,10 +1,10 @@
 ## DNI
-∙ minors under 18 / подростки младше 18.<br/>
+∙ minors under 18.<br/>
 ∙ instant block for <ins>transphobes</ins>/proshippers (esp genshin/hsr/jjk/homestuck ones)/xenophobes/racists/<ins>military edgelords/war fetishists</ins>.<br/>
 ∙ flirty/aggressive people or/and toxic trolls. 
 
 i usually block whenever i have personal reason to. thanks for being considerate.<br/>
 
-ксенофобные/фэтфобные шутки от ру комьюнити, люди юзающие слова к*ч и другие признаки морального распада — банятся мной безвременно. 
+ подростки младше 18 — мы можем обсудить смолтоки, но не дружить. ксенофобные/фэтфобные шутки от ру комьюнити, люди юзающие слова к*ч и другие признаки морального распада — банятся мной безвременно. 
 
 check my [straw.page](https://sacresscersade.straw.page/) tho 
