@@ -5,6 +5,4 @@
 
 i usually block whenever i have personal reason to. thanks for being considerate.<br/>
 
-check my [straw.page](https://sacresscersade.straw.page/) tho 
-
 <img width="540" height="303" alt="kjjjkk" src="https://github.com/user-attachments/assets/62b7eead-6521-4c20-9d20-9ee04631c1f0" />
