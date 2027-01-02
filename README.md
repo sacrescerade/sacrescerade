@@ -1,5 +1,5 @@
 ## DNI
-∙ minors under 18. I'm up for fandom discussions, but not friendship/etc. <br/>
+∙ minors under 18. I'm up for fandom discussions/small talk, but not friendship/etc. <br/>
 ∙ instant block for <ins>transphobes</ins>/proshippers (esp genshin/hsr/jjk/homestuck ones)/xenophobes/racists/<ins>military edgelords/war fetishists</ins>.<br/>
 ∙ flirty/aggressive people or/and toxic trolls. 
 
